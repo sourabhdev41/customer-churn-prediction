@@ -116,7 +116,7 @@ See [`docs/PROJECT_REPORT.md`](docs/PROJECT_REPORT.md) for the full methodology 
 
 ## Author
 
-Add your name, college, course and academic year here before submitting the project.
+Sourabh Shrivastava
 
 ## License
 
